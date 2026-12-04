@@ -1,0 +1,419 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Reunião de 03/12: decisões e tarefas · Rádio Arquivo</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet"><link rel="icon" href="../assets/id-visual/ccsp-simbolo.png"><style>
+:root{--bordo:#692631;--bordo2:#4d1b24;--preto:#000;--ink:#1d1d1d;--graf:#414141;--muted:#6b6b6b;--line:#e2dcdc;--bg:#f7f5f3;--card:#fff;--amarelo:#FFD800;--verm:#EE4034;
+--sans:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--cond:"Roboto Condensed","Roboto",Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+a{color:var(--bordo)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+.top{background:var(--bordo);color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.top .in{max-width:1080px;margin:0 auto;padding:18px 18px 22px}
+.top img.logo{height:34px;width:auto;display:block;margin-bottom:18px}
+.kick{font:700 12px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font:900 clamp(28px,6vw,46px)/1.05 var(--sans);margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+.top p.sub{margin:0;max-width:720px;font-weight:300;font-size:17px;text-wrap:pretty}
+.stamp{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font:400 14px var(--cond)}
+.stamp b{font-weight:700}
+.stamp span{background:rgba(255,255,255,.12);padding:4px 9px;border-radius:999px}
+main{max-width:1080px;margin:0 auto;padding:6px 18px 40px}
+nav.jump{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -18px;padding:8px 18px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav.jump::-webkit-scrollbar{display:none}
+nav.jump a{flex:none;font:700 13.5px var(--cond);text-decoration:none;color:var(--ink);padding:9px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+h2{font:900 24px/1.15 var(--sans);margin:34px 0 4px;scroll-margin-top:64px}
+h2+p.lead{margin:0 0 14px;color:var(--graf)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--graf);margin:6px 0 14px}
+.st{display:inline-flex;align-items:center;gap:6px;font:700 12.5px var(--cond);letter-spacing:.02em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.st i{font-style:normal;font-size:13px}
+.st.feito{background:#1d1d1d;color:#fff}.st.andamento{background:var(--amarelo);color:#000}.st.falta{background:#fff;color:var(--bordo);border:1.5px solid var(--bordo)}.st.definir{background:#ececec;color:#444}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.marcos{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.marcos li{background:var(--card);border-left:5px solid var(--bordo);border-radius:8px;padding:10px 12px}
+.marcos b{display:block;font:900 22px var(--sans);color:var(--bordo)}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.prog{border-top:6px solid var(--c)}
+.prog h3{font:900 19px/1.2 var(--sans);margin:2px 0 2px}
+.prog .tipo{font:700 12.5px var(--cond);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.prog p{margin:8px 0 0;font-size:15px}
+.prog .quem{font-size:13.5px;color:var(--graf);margin-top:8px}
+.tree{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 12px;font:15px/1.6 var(--sans)}
+.tree ul{list-style:none;margin:0;padding-left:18px;border-left:2px solid var(--line)}
+.tree>ul{padding-left:0;border:0}
+.tree li{padding:2px 0 2px 10px;position:relative}
+.tree small{color:var(--muted);font-family:var(--cond)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.filters button{font:700 13.5px var(--cond);min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--bordo);color:#fff;border-color:var(--bordo)}
+.area{margin:0 0 16px}
+.area h3{font:900 18px var(--sans);margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.area h3 small{font:400 14px var(--sans);color:var(--muted)}
+.area .papel{margin:2px 0 8px;font-size:14px;color:var(--graf)}
+.tasks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start}
+.task .id{font:700 14px var(--cond);background:var(--ink);color:#fff;border-radius:6px;padding:2px 7px;margin-top:2px}
+.task .tx{font-size:15px}
+.task .meta{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:13.5px;color:var(--graf)}
+.task.feito .tx{color:var(--muted)}
+.eps{display:grid;gap:10px}
+details.ep{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.ep summary{list-style:none;cursor:pointer;padding:13px 15px}
+details.ep summary::-webkit-details-marker{display:none}
+.ep-top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.ep-top .cod{font:700 14px var(--cond);background:var(--bordo);color:#fff;border-radius:6px;padding:2px 7px}
+.ep-top .dt{font:400 14px var(--cond);color:var(--graf)}
+.ep h3{font:900 18px/1.2 var(--sans);margin:6px 0 8px}
+.bar{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.bar span{height:8px;border-radius:2px;background:#e8e4e4}
+.bar span.ok{background:var(--ink)}.bar span.now{background:var(--amarelo);outline:1.5px solid #000}
+.ep .fase{font-size:13.5px;color:var(--graf);margin-top:6px}
+.ep .fase b{color:var(--bordo)}
+.ep .more{font:700 13px var(--cond);color:var(--bordo);margin-top:6px;display:inline-block}
+.ep .more::after{content:" ▾"}details.ep[open] .more::after{content:" ▴"}
+.ep .body{padding:0 15px 14px;border-top:1px dashed var(--line)}
+.ep .body h5{font:700 12.5px var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:12px 0 4px}
+.ep .body ul{list-style:none;margin:0;padding:0}
+.ep .body .it{display:flex;gap:8px;align-items:baseline;padding:5px 0;border-top:1px dashed var(--line);font-size:14.5px}
+.ep .body .num{font:700 13px var(--cond);min-width:30px}
+.ep .body .txt{flex:1}
+.ep .body .badge{font:700 10.5px var(--cond);text-transform:uppercase;background:var(--bordo);color:#fff;border-radius:4px;padding:2px 5px}
+.ep .body h4{display:none}
+.fases{font-size:13px;color:var(--muted);margin:0 0 10px}
+.docs{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.doc{display:flex;flex-direction:column;gap:6px}
+.doc .h{display:flex;gap:8px;align-items:baseline}
+.doc .id{font:700 14px var(--cond);background:var(--bordo);color:#fff;border-radius:6px;padding:2px 7px}
+.doc h3{font:700 17px/1.25 var(--sans);margin:0}
+.doc p{margin:0;font-size:14.5px;color:var(--graf)}
+.doc .v{font:400 13px var(--cond);color:var(--muted)}
+.doc .acts{display:flex;gap:8px;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;font:700 14.5px var(--cond);text-decoration:none;border:1.5px solid var(--bordo)}
+.btn.p{background:var(--bordo);color:#fff}.btn.s{background:#fff;color:var(--bordo)}
+ol.dec{margin:0;padding-left:22px}ol.dec li{margin:0 0 6px}
+.abertas{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.abertas li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--verm);border-radius:8px;padding:10px 12px}
+.abertas small{display:block;color:var(--muted);font-family:var(--cond);margin-top:3px}
+.how{background:var(--ink);color:#fff;border-radius:12px;padding:16px 18px}
+.how h2{color:#fff;margin-top:0}.how a{color:var(--amarelo)}
+.how ol{margin:6px 0 0;padding-left:20px}.how li{margin-bottom:6px}
+.log{list-style:none;margin:0;padding:0}.log li{padding:8px 0;border-top:1px dashed var(--line)}.log b{font-family:var(--cond)}
+footer{max-width:1080px;margin:0 auto;padding:20px 18px 40px;font-size:13.5px;color:var(--muted)}
+footer img{height:22px;display:block;margin-bottom:10px;background:var(--bordo);padding:6px 8px;border-radius:4px;box-sizing:content-box}
+/* documento */
+.doc-page main{max-width:820px}
+.doc-page .back{display:inline-block;margin:14px 0 0;font:700 14px var(--cond);text-decoration:none}
+.prose{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 20px;margin-top:12px}
+.prose h1{font-size:clamp(24px,5vw,34px);color:var(--bordo);margin:18px 0 6px}
+.prose>p:first-child{margin-top:16px;color:var(--graf)}
+.prose h2{font-size:21px;border-top:3px solid var(--bordo);padding-top:12px;margin-top:28px}
+.prose h3{font:900 17px var(--sans);margin:20px 0 6px}
+.prose p,.prose li{font-size:16px}
+.prose blockquote{margin:8px 0;padding:8px 14px;border-left:4px solid var(--amarelo);background:#fffbe0}
+.prose blockquote p{margin:4px 0}
+.prose table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0;display:block;overflow-x:auto}
+.prose th,.prose td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+.prose th{background:#f2eded;font-family:var(--cond)}
+.prose pre{background:#1d1d1d;color:#fff;padding:12px 14px;border-radius:8px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+.prose code{font-family:ui-monospace,Menlo,monospace}
+.prose ul li input{margin-right:6px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:10px 0}
+.swatches .sw{border-radius:8px;padding:12px 10px;font:13px/1.35 var(--cond);min-height:96px;display:flex;flex-direction:column;gap:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.swatches .sw b{font-size:15px}.swatches .sw small{opacity:.85}
+.swatch-row{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.logo-box{border-radius:8px;padding:16px 18px;display:flex;align-items:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.logo-box.bordo{background:var(--bordo)}.logo-box.preto{background:#000}
+.logo-box img{max-width:100%;height:auto;max-height:46px}
+@media (max-width:600px){.prose{padding:4px 14px 16px;border-radius:0;margin:12px -18px 0;border-left:0;border-right:0}}
+@media print{nav.jump,.filters,.backs,.acts{display:none}body{background:#fff}.prose{border:0;padding:0}details.ep{break-inside:avoid}}
+</style></head><body class="doc-page"><header class="top"><div class="in"><img class="logo" src="../assets/id-visual/nucleo-memoria-logo-branco.png" alt="Núcleo Memória · Centro Cultural São Paulo"><p class="kick">D1 · v1 · 04/12/2026</p><h1>Reunião de 03/12: decisões e tarefas</h1><p class="sub">Rádio Arquivo · Núcleo Memória · Centro Cultural São Paulo</p></div></header><main><div class="backs"><a class="back" href="../index.html#documentos">← Voltar à central</a> · <a class="back" href="../pdf/ata-2026-12-03.pdf" download>Baixar PDF</a></div><article class="prose"><p><em>Rádio Arquivo, Rádio CCSP e programas. Participaram Gustavo Kuma (Voz Ativa), Victor Matheus (Núcleo Memória) e Thiago (Comunicação). Registro feito a partir da gravação da reunião; corrijam o que estiver errado.</em></p>
+<h2>Resumo</h2>
+<ul>
+<li>O <strong>Rádio CCSP</strong> continua sendo o perfil-mãe. Dentro dele ficam o <strong>Rádio Arquivo</strong>, com os quadros Desarquivando e Conversa de Acervo, o <strong>Cena Cultural São Paulo</strong>, com feed próprio, e provavelmente os programas individuais.</li>
+<li>O <strong>YouTube</strong> é a plataforma principal. O Spotify fica como opção.</li>
+<li>Toda a programação chega por formulário, <strong>com todos os episódios de uma vez</strong> e pelo menos uma semana antes de cada lançamento.</li>
+<li>Cada episódio tem <strong>3 posts</strong>. A Comunicação vai ver com a equipe de redes se consegue absorver.</li>
+<li>O <strong>EP0</strong> do Rádio Arquivo sai em <strong>17/12</strong>. O programa do <strong>Clemente</strong> sai em <strong>11/12</strong>.</li>
+</ul>
+<h2>Estrutura dos programas</h2>
+<table>
+<thead>
+<tr>
+<th>Nível</th>
+<th>O que é</th>
+<th>Programas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Perfil-mãe</td>
+<td>A conta da rádio, que já tem 132 episódios</td>
+<td>Rádio CCSP</td>
+</tr>
+<tr>
+<td>Podcast</td>
+<td>Cada um com capa e página própria</td>
+<td>Rádio Arquivo · Cena Cultural São Paulo · programas individuais (tendência)</td>
+</tr>
+<tr>
+<td>Quadro</td>
+<td>Dentro do podcast; aparece no título e na descrição do episódio</td>
+<td>Desarquivando · Conversa de Acervo (no Rádio Arquivo)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Por que o Cena Cultural SP fica fora do Rádio Arquivo:</strong> o Rádio Arquivo é sobre o acervo. O Cena Cultural SP é sobre a programação do Centro Cultural. Se ele crescer e ganhar quadros próprios, já tem onde colocá-los.</p>
+<p><strong>Programas individuais:</strong> Moisés da Rocha, Alex Antunes, Clemente e Ricardo Coelho. A tendência foi cada um virar um programa, e não um quadro do Rádio Arquivo, porque a proposta deles é outra. O Edgar entra depois.</p>
+<h2>Decisões</h2>
+<ol>
+<li>O Rádio CCSP continua sendo o perfil-mãe, por ter mais material. Os podcasts ficam dentro dele.</li>
+<li>O Rádio Arquivo é um podcast com quadros dentro: Desarquivando e Conversa de Acervo. O quadro aparece no título e na descrição do episódio.</li>
+<li>O Cena Cultural São Paulo tem feed próprio dentro do Rádio CCSP, porque trata da programação, e não do acervo.</li>
+<li>O YouTube é a plataforma principal; o Spotify fica como opção.</li>
+<li>Todas as vinhetas do Rádio Arquivo seguem o mesmo molde: manchetes em cacofonia e o nome do quadro no fim. O Cena Cultural SP tem formato livre.</li>
+<li>Os créditos entram entre os blocos de conteúdo, e não só no começo ou no fim.</li>
+<li>Cada episódio tem 3 posts: 1 uma semana antes e 2 depois do lançamento.</li>
+<li>O áudio, os textos e a sinopse chegam pelo formulário de programação, pelo menos uma semana antes, com todos os episódios de uma vez.</li>
+</ol>
+<h2>Plataformas</h2>
+<ul>
+<li><strong>YouTube como principal.</strong> Com o próprio canal, o CCSP guarda o acervo e não depende de uma plataforma de áudio que pode mudar as regras. A regra de direito autoral também vale no YouTube: trilha e trechos de música de terceiros precisam de liberação, mesmo sem monetização.</li>
+<li><strong>Spotify como opção.</strong> Quem administra a conta libera o acesso de cada pessoa pelo e-mail dela, sem compartilhar senha. Atenção: na reunião falamos em liberar por podcast, mas, segundo a ajuda do Spotify, numa conta com vários podcasts a permissão de uma pessoa vale para todos eles (ver D3).</li>
+<li><strong>Ideia, sem decisão:</strong> deixar a rádio ao vivo o tempo todo no YouTube. Dá para manter transmissões contínuas.</li>
+</ul>
+<h2>Identidade visual</h2>
+<ul>
+<li>Precisam de arte: <strong>Rádio CCSP, Rádio Arquivo, Desarquivando, Conversa de Acervo e Cena Cultural SP</strong>. Os programas individuais entram depois.</li>
+<li><strong>Capas fixas</strong> em 3000 × 3000 px (Spotify) e <strong>versão 16:9</strong> em 3840 × 2160 px (YouTube).</li>
+<li><strong>Template de episódio</strong> editável: muda o texto, a foto ou a cor.</li>
+<li><strong>Cor diferente por quadro</strong>, para reconhecer de longe. Referência: o podcast <em>Não Inviabilize</em>, em que a capa do programa é amarela e cada quadro tem a sua cor.</li>
+<li>Outras referências: <em>Rádio Novelo Apresenta</em> (um perfil com vários programas) e uma identidade com ondas que o Núcleo já usou (a localizar).</li>
+<li>Detalhes no documento D3.</li>
+</ul>
+<h2>Produção e publicação</h2>
+<ul>
+<li><strong>O que chega por episódio:</strong> o áudio e os textos (a copy, com as informações do programa). O formulário de programação recebe tudo de uma vez, com uma pasta complementar com o cronograma e as sinopses.</li>
+<li><strong>Prazo:</strong> pelo menos uma semana antes do lançamento, porque a publicação é agendada.</li>
+<li><strong>Redes:</strong> 3 posts por episódio (1 uma semana antes, 2 depois). Cada programa novo soma pelo menos 4 publicações. Se o conteúdo chegar pronto (vídeo e fotos), a Comunicação ganha metade do trabalho.</li>
+<li><strong>Vinheta:</strong> no Rádio Arquivo, manchetes em cacofonia e o nome do quadro no fim. O Desarquivando já tem a sua; a Conversa de Acervo segue o mesmo molde com outras manchetes. O Cena Cultural SP é livre.</li>
+<li><strong>Créditos:</strong> entre os blocos, como nos filmes antigos, com uma trilha marcando a pausa.</li>
+<li><strong>Edição:</strong> modelo leve (corta o começo e o fim e tira o ruído). Reorganizar falas é outro trabalho. Detalhes no D7.</li>
+<li><strong>Gravação remota</strong> é possível, com uma plataforma gratuita que grava. A qualidade depende do equipamento e do lugar de cada pessoa. Passo a passo no D6.</li>
+<li><strong>Agenda do estúdio:</strong> quem agenda é a Marta. Na quarta, o estúdio está livre das 10h às 14h (o Lab Rádio começa às 14h). Na terça ao meio-dia tem o Alta Fidelidade, com o Nelson.</li>
+</ul>
+<h2>Quem faz o quê</h2>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Tarefa</th>
+<th>Quem</th>
+<th>Prazo</th>
+<th>Situação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V1</td>
+<td>Publicar esta central do projeto</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>04/12</td>
+<td>feito</td>
+</tr>
+<tr>
+<td>V2</td>
+<td>Montar o pacote de programação do Desarquivando T1: cronograma, sinopses e textos completos do EP0, para o formulário de vocês (tudo de uma vez)</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>04/12</td>
+<td>feito</td>
+</tr>
+<tr>
+<td>V3</td>
+<td>Listar as peças de identidade visual e o brief para a equipe de design</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>04/12</td>
+<td>feito</td>
+</tr>
+<tr>
+<td>V4</td>
+<td>Mandar um áudio explicando a ideia de identidade visual (cores por quadro)</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>09/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>V5</td>
+<td>Vinheta do Rádio Arquivo: manchetes em cacofonia e nome do quadro no fim. Desarquivando gravada em 03/12; Conversa de Acervo ainda falta</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>10/12</td>
+<td>em andamento</td>
+</tr>
+<tr>
+<td>V6</td>
+<td>Entregar o áudio final do EP0</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>10/12</td>
+<td>em andamento</td>
+</tr>
+<tr>
+<td>V7</td>
+<td>Entregar prontos os 3 posts do EP0 (vídeo do tour e fotos)</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>10/12</td>
+<td>em andamento</td>
+</tr>
+<tr>
+<td>V8</td>
+<td>Passo a passo da gravação remota do Cena Cultural SP; organizar a gravação quando houver data</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>quando houver data</td>
+<td>em andamento</td>
+</tr>
+<tr>
+<td>V9</td>
+<td>Nota sobre o modelo de edição e as expectativas, para a coordenação</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>04/12</td>
+<td>feito</td>
+</tr>
+<tr>
+<td>V10</td>
+<td>Ajudar no mapeamento de fluxos: quem grava, onde e com qual equipamento</td>
+<td>Voz Ativa (Gustavo Kuma)</td>
+<td>a combinar</td>
+<td>a definir</td>
+</tr>
+<tr>
+<td>N1</td>
+<td>Autorizações do EP0: vozes do Corredor da Dança (Renata e Sérgio), Thiago Mota e uso do Canto da Prosa (itens 0.1 a 0.3)</td>
+<td>Núcleo Memória (Victor Matheus)</td>
+<td>11/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>N2</td>
+<td>Confirmar a estrutura: Rádio Arquivo com os quadros Desarquivando e Conversa de Acervo, e os nomes</td>
+<td>Núcleo Memória (Victor Matheus)</td>
+<td>09/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>N3</td>
+<td>Mandar o logo do Núcleo em vetor e dizer se há regras de uso</td>
+<td>Núcleo Memória (Victor Matheus)</td>
+<td>09/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>N4</td>
+<td>Ouvir e aprovar o EP0</td>
+<td>Núcleo Memória (Victor Matheus)</td>
+<td>14/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>N5</td>
+<td>Convites do EP1 (itens 1.1 e 1.2)</td>
+<td>Núcleo Memória (Victor Matheus)</td>
+<td>11/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>N6</td>
+<td>Revisar e preencher os créditos do EP0 (grafias, sobrenome da Cássia)</td>
+<td>Núcleo Memória (Victor Matheus)</td>
+<td>11/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>C1</td>
+<td>Conversar com a equipe de redes sociais sobre capacidade: 3 posts por episódio e pelo menos 4 a mais por programa novo</td>
+<td>Comunicação (Thiago)</td>
+<td>09/12</td>
+<td>em andamento</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>Marcar a reunião com a equipe de design</td>
+<td>Comunicação (Thiago)</td>
+<td>09/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>Recuperar o acesso à conta do Rádio CCSP no Spotify (hoje num Gmail pessoal) e liberar cada responsável pelo próprio e-mail, sem compartilhar senha</td>
+<td>Comunicação (Thiago)</td>
+<td>10/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>Criar o podcast Rádio Arquivo no Spotify e a playlist no YouTube; agendar o EP0 para 17/12</td>
+<td>Comunicação (Thiago)</td>
+<td>14/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>Passar a diretriz de postagem do Instagram e quem revisa os textos (jornalista ou copy)</td>
+<td>Comunicação (Thiago)</td>
+<td>09/12</td>
+<td>falta</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>Decidir se os episódios entram no site com uma matéria</td>
+<td>Comunicação (Thiago)</td>
+<td>a combinar</td>
+<td>a definir</td>
+</tr>
+<tr>
+<td>R1</td>
+<td>Manter a agenda do Lab Rádio à vista. Hoje: quarta das 10h às 14h livre (o Lab Rádio começa às 14h); terça ao meio-dia tem o Alta Fidelidade</td>
+<td>Rádio CCSP (Marta)</td>
+<td>contínuo</td>
+<td>em andamento</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>Organizar os programas individuais e responder se o Moisés da Rocha entra só com o mensal ou com todos</td>
+<td>Rádio CCSP (Marta)</td>
+<td>a combinar</td>
+<td>a definir</td>
+</tr>
+<tr>
+<td>E1</td>
+<td>Pedido de compra de equipamento para gravar quando a verificação é feita pela SST</td>
+<td>Coordenação (Elisa)</td>
+<td>a combinar</td>
+<td>em andamento</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Releases para a imprensa nos lançamentos</td>
+<td>Coordenação (Elisa)</td>
+<td>17/12</td>
+<td>a definir</td>
+</tr>
+<tr>
+<td>G1</td>
+<td>Identidade visual: Rádio CCSP, Rádio Arquivo, Desarquivando, Conversa de Acervo e Cena Cultural SP. Capas fixas e template de episódio</td>
+<td>Equipe de design (a definir)</td>
+<td>capa do EP0 até 10/12</td>
+<td>falta</td>
+</tr>
+</tbody>
+</table>
+<h2>Em aberto</h2>
+<ul>
+<li>O feed do Rádio CCSP muda de nome? <em>(Rádio CCSP)</em></li>
+<li>Os programas de Moisés da Rocha, Alex Antunes, Clemente e Ricardo Coelho entram como programas próprios? A tendência na reunião foi essa. <em>(Rádio CCSP)</em></li>
+<li>O Moisés da Rocha entra só com o programa mensal ou com todos os que ele grava? <em>(Rádio CCSP)</em></li>
+<li>Qual é o e-mail certo da conta do Rádio CCSP? Na reunião saíram versões diferentes. <em>(Comunicação)</em></li>
+<li>O que fazer com o perfil Podcast CCSP, parado desde 2021? <em>(Comunicação)</em></li>
+<li>A rádio fica ao vivo o tempo todo no YouTube? Foi uma ideia, sem decisão. <em>(Rádio CCSP e Comunicação)</em></li>
+<li>Quem é a pessoa responsável pelo Cena Cultural São Paulo? <em>(Coordenação)</em></li>
+</ul>
+<h2>Outros assuntos</h2>
+<ul>
+<li><strong>Mapeamento de fluxos:</strong> o Zé está mapeando quem grava, onde e com qual equipamento. A Voz Ativa pode ajudar depois.</li>
+<li><strong>Equipamento:</strong> quando a verificação é feita pela SST, não há equipamento para gravar. A Elisa vai pedir a compra.</li>
+<li><strong>Programas da Marta:</strong> a Cláudia começou a organizar.</li>
+<li><strong>Expectativa:</strong> o que está planejado num podcast não é o que vai ao ar, e o primeiro episódio não é igual aos seguintes. Vale avisar quem decide, para medir o resultado pelo que foi lançado.</li>
+</ul></article></main><footer><img src="../assets/id-visual/ccsp-regua-de-logos.png" alt="Associação Amigos do CCSP, Centro Cultural São Paulo e Prefeitura de São Paulo">Rádio Arquivo · Núcleo Memória do Centro Cultural São Paulo. Página mantida pela Voz Ativa Produções. Identidade visual provisória, tirada do site do Núcleo (ver D3). Achou um erro? Avise no grupo com o código do item.</footer></body></html>

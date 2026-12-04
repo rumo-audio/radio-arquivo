@@ -1,0 +1,228 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Plano de redes do EP0 · Rádio Arquivo</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet"><link rel="icon" href="../assets/id-visual/ccsp-simbolo.png"><style>
+:root{--bordo:#692631;--bordo2:#4d1b24;--preto:#000;--ink:#1d1d1d;--graf:#414141;--muted:#6b6b6b;--line:#e2dcdc;--bg:#f7f5f3;--card:#fff;--amarelo:#FFD800;--verm:#EE4034;
+--sans:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--cond:"Roboto Condensed","Roboto",Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+a{color:var(--bordo)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+.top{background:var(--bordo);color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.top .in{max-width:1080px;margin:0 auto;padding:18px 18px 22px}
+.top img.logo{height:34px;width:auto;display:block;margin-bottom:18px}
+.kick{font:700 12px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font:900 clamp(28px,6vw,46px)/1.05 var(--sans);margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+.top p.sub{margin:0;max-width:720px;font-weight:300;font-size:17px;text-wrap:pretty}
+.stamp{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font:400 14px var(--cond)}
+.stamp b{font-weight:700}
+.stamp span{background:rgba(255,255,255,.12);padding:4px 9px;border-radius:999px}
+main{max-width:1080px;margin:0 auto;padding:6px 18px 40px}
+nav.jump{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -18px;padding:8px 18px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav.jump::-webkit-scrollbar{display:none}
+nav.jump a{flex:none;font:700 13.5px var(--cond);text-decoration:none;color:var(--ink);padding:9px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+h2{font:900 24px/1.15 var(--sans);margin:34px 0 4px;scroll-margin-top:64px}
+h2+p.lead{margin:0 0 14px;color:var(--graf)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--graf);margin:6px 0 14px}
+.st{display:inline-flex;align-items:center;gap:6px;font:700 12.5px var(--cond);letter-spacing:.02em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.st i{font-style:normal;font-size:13px}
+.st.feito{background:#1d1d1d;color:#fff}.st.andamento{background:var(--amarelo);color:#000}.st.falta{background:#fff;color:var(--bordo);border:1.5px solid var(--bordo)}.st.definir{background:#ececec;color:#444}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.marcos{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.marcos li{background:var(--card);border-left:5px solid var(--bordo);border-radius:8px;padding:10px 12px}
+.marcos b{display:block;font:900 22px var(--sans);color:var(--bordo)}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.prog{border-top:6px solid var(--c)}
+.prog h3{font:900 19px/1.2 var(--sans);margin:2px 0 2px}
+.prog .tipo{font:700 12.5px var(--cond);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.prog p{margin:8px 0 0;font-size:15px}
+.prog .quem{font-size:13.5px;color:var(--graf);margin-top:8px}
+.tree{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 12px;font:15px/1.6 var(--sans)}
+.tree ul{list-style:none;margin:0;padding-left:18px;border-left:2px solid var(--line)}
+.tree>ul{padding-left:0;border:0}
+.tree li{padding:2px 0 2px 10px;position:relative}
+.tree small{color:var(--muted);font-family:var(--cond)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.filters button{font:700 13.5px var(--cond);min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--bordo);color:#fff;border-color:var(--bordo)}
+.area{margin:0 0 16px}
+.area h3{font:900 18px var(--sans);margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.area h3 small{font:400 14px var(--sans);color:var(--muted)}
+.area .papel{margin:2px 0 8px;font-size:14px;color:var(--graf)}
+.tasks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start}
+.task .id{font:700 14px var(--cond);background:var(--ink);color:#fff;border-radius:6px;padding:2px 7px;margin-top:2px}
+.task .tx{font-size:15px}
+.task .meta{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:13.5px;color:var(--graf)}
+.task.feito .tx{color:var(--muted)}
+.eps{display:grid;gap:10px}
+details.ep{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.ep summary{list-style:none;cursor:pointer;padding:13px 15px}
+details.ep summary::-webkit-details-marker{display:none}
+.ep-top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.ep-top .cod{font:700 14px var(--cond);background:var(--bordo);color:#fff;border-radius:6px;padding:2px 7px}
+.ep-top .dt{font:400 14px var(--cond);color:var(--graf)}
+.ep h3{font:900 18px/1.2 var(--sans);margin:6px 0 8px}
+.bar{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.bar span{height:8px;border-radius:2px;background:#e8e4e4}
+.bar span.ok{background:var(--ink)}.bar span.now{background:var(--amarelo);outline:1.5px solid #000}
+.ep .fase{font-size:13.5px;color:var(--graf);margin-top:6px}
+.ep .fase b{color:var(--bordo)}
+.ep .more{font:700 13px var(--cond);color:var(--bordo);margin-top:6px;display:inline-block}
+.ep .more::after{content:" ▾"}details.ep[open] .more::after{content:" ▴"}
+.ep .body{padding:0 15px 14px;border-top:1px dashed var(--line)}
+.ep .body h5{font:700 12.5px var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:12px 0 4px}
+.ep .body ul{list-style:none;margin:0;padding:0}
+.ep .body .it{display:flex;gap:8px;align-items:baseline;padding:5px 0;border-top:1px dashed var(--line);font-size:14.5px}
+.ep .body .num{font:700 13px var(--cond);min-width:30px}
+.ep .body .txt{flex:1}
+.ep .body .badge{font:700 10.5px var(--cond);text-transform:uppercase;background:var(--bordo);color:#fff;border-radius:4px;padding:2px 5px}
+.ep .body h4{display:none}
+.fases{font-size:13px;color:var(--muted);margin:0 0 10px}
+.docs{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.doc{display:flex;flex-direction:column;gap:6px}
+.doc .h{display:flex;gap:8px;align-items:baseline}
+.doc .id{font:700 14px var(--cond);background:var(--bordo);color:#fff;border-radius:6px;padding:2px 7px}
+.doc h3{font:700 17px/1.25 var(--sans);margin:0}
+.doc p{margin:0;font-size:14.5px;color:var(--graf)}
+.doc .v{font:400 13px var(--cond);color:var(--muted)}
+.doc .acts{display:flex;gap:8px;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;font:700 14.5px var(--cond);text-decoration:none;border:1.5px solid var(--bordo)}
+.btn.p{background:var(--bordo);color:#fff}.btn.s{background:#fff;color:var(--bordo)}
+ol.dec{margin:0;padding-left:22px}ol.dec li{margin:0 0 6px}
+.abertas{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.abertas li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--verm);border-radius:8px;padding:10px 12px}
+.abertas small{display:block;color:var(--muted);font-family:var(--cond);margin-top:3px}
+.how{background:var(--ink);color:#fff;border-radius:12px;padding:16px 18px}
+.how h2{color:#fff;margin-top:0}.how a{color:var(--amarelo)}
+.how ol{margin:6px 0 0;padding-left:20px}.how li{margin-bottom:6px}
+.log{list-style:none;margin:0;padding:0}.log li{padding:8px 0;border-top:1px dashed var(--line)}.log b{font-family:var(--cond)}
+footer{max-width:1080px;margin:0 auto;padding:20px 18px 40px;font-size:13.5px;color:var(--muted)}
+footer img{height:22px;display:block;margin-bottom:10px;background:var(--bordo);padding:6px 8px;border-radius:4px;box-sizing:content-box}
+/* documento */
+.doc-page main{max-width:820px}
+.doc-page .back{display:inline-block;margin:14px 0 0;font:700 14px var(--cond);text-decoration:none}
+.prose{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 20px;margin-top:12px}
+.prose h1{font-size:clamp(24px,5vw,34px);color:var(--bordo);margin:18px 0 6px}
+.prose>p:first-child{margin-top:16px;color:var(--graf)}
+.prose h2{font-size:21px;border-top:3px solid var(--bordo);padding-top:12px;margin-top:28px}
+.prose h3{font:900 17px var(--sans);margin:20px 0 6px}
+.prose p,.prose li{font-size:16px}
+.prose blockquote{margin:8px 0;padding:8px 14px;border-left:4px solid var(--amarelo);background:#fffbe0}
+.prose blockquote p{margin:4px 0}
+.prose table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0;display:block;overflow-x:auto}
+.prose th,.prose td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+.prose th{background:#f2eded;font-family:var(--cond)}
+.prose pre{background:#1d1d1d;color:#fff;padding:12px 14px;border-radius:8px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+.prose code{font-family:ui-monospace,Menlo,monospace}
+.prose ul li input{margin-right:6px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:10px 0}
+.swatches .sw{border-radius:8px;padding:12px 10px;font:13px/1.35 var(--cond);min-height:96px;display:flex;flex-direction:column;gap:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.swatches .sw b{font-size:15px}.swatches .sw small{opacity:.85}
+.swatch-row{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.logo-box{border-radius:8px;padding:16px 18px;display:flex;align-items:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.logo-box.bordo{background:var(--bordo)}.logo-box.preto{background:#000}
+.logo-box img{max-width:100%;height:auto;max-height:46px}
+@media (max-width:600px){.prose{padding:4px 14px 16px;border-radius:0;margin:12px -18px 0;border-left:0;border-right:0}}
+@media print{nav.jump,.filters,.backs,.acts{display:none}body{background:#fff}.prose{border:0;padding:0}details.ep{break-inside:avoid}}
+</style></head><body class="doc-page"><header class="top"><div class="in"><img class="logo" src="../assets/id-visual/nucleo-memoria-logo-branco.png" alt="Núcleo Memória · Centro Cultural São Paulo"><p class="kick">D5 · v1 · 04/12/2026</p><h1>Plano de redes do EP0</h1><p class="sub">Rádio Arquivo · Núcleo Memória · Centro Cultural São Paulo</p></div></header><main><div class="backs"><a class="back" href="../index.html#documentos">← Voltar à central</a> · <a class="back" href="../pdf/redes-ep0.pdf" download>Baixar PDF</a></div><article class="prose"><p><em>Versão 1, de 04/12/2026. Segue o combinado em 03/12: 3 posts por episódio, sendo 1 uma semana antes e 2 depois do lançamento. A Voz Ativa entrega o material editado; a Comunicação revisa, ajusta à diretriz do Instagram do CCSP e publica. As legendas são rascunho e precisam da revisão de texto (C5).</em></p>
+<h2>Calendário</h2>
+<table>
+<thead>
+<tr>
+<th>Post</th>
+<th>Data</th>
+<th>Formato</th>
+<th>Material</th>
+<th>Quem edita</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · Antes</td>
+<td>qui 10/12</td>
+<td>Reels vertical, 30 a 45 s</td>
+<td>Vídeo da visita guiada de 26/11</td>
+<td>Voz Ativa</td>
+</tr>
+<tr>
+<td>2 · Lançamento</td>
+<td>qui 17/12</td>
+<td>Carrossel: capa + 3 a 5 imagens</td>
+<td>Capa do Rádio Arquivo, fotos do prédio e do Núcleo</td>
+<td>Voz Ativa, com a capa da equipe de design</td>
+</tr>
+<tr>
+<td>3 · Depois</td>
+<td>ter 22/12 <strong>[conferir o recesso]</strong></td>
+<td>Reels vertical com áudio, 30 a 45 s</td>
+<td>Trecho do episódio sobre a ficha "grupo de rap" (1999)</td>
+<td>Voz Ativa</td>
+</tr>
+</tbody>
+</table>
+<p>Se o recesso do CCSP começar antes de 22/12, o post 3 passa para a primeira semana de janeiro, junto com o anúncio do EP1.</p>
+<h2>Post 1 · antes (10/12)</h2>
+<p><strong>Ideia:</strong> o prédio guarda a própria história, e quase ninguém sabe.</p>
+<p><strong>Corte:</strong> Thiago Mota na visita: o Centro Cultural nasceu num terreno que sobrou das obras do metrô, e o Corredor da Dança ganhou esse nome pela ocupação espontânea. Terminar na porta do Núcleo Memória.</p>
+<p><strong>Texto na tela:</strong> "O Centro Cultural São Paulo guarda a própria história. Você sabia?"</p>
+<p><strong>Legenda (rascunho):</strong></p>
+<blockquote>
+<p>Desde 2000, o Núcleo Memória guarda a história do Centro Cultural São Paulo: fotos, fitas, cartazes e fichas de mais de quatro décadas. No dia 17/12 estreia o Rádio Arquivo, o podcast do Núcleo, com o episódio zero: quem guarda a memória deste lugar? No YouTube e no Spotify.</p>
+</blockquote>
+<h2>Post 2 · lançamento (17/12)</h2>
+<p><strong>Ideia:</strong> já está no ar.</p>
+<p><strong>Carrossel:</strong>
+1. Capa do Rádio Arquivo, com "Episódio 0 · no ar".
+2. Foto do Corredor da Dança.
+3. Uma ficha do catálogo ou um cartaz antigo (com autorização do Núcleo).
+4. Foto do estúdio da rádio ou do Núcleo.
+5. "Ouça no YouTube e no Spotify", com o link na bio.</p>
+<p><strong>Legenda (rascunho):</strong></p>
+<blockquote>
+<p>Saiu o episódio zero do Rádio Arquivo. Gustavo Kuma volta ao Centro Cultural São Paulo, onde foi estagiário, para entender quem guarda a memória do prédio. Com Victor Matheus e Cássia, do Núcleo Memória, Thiago Mota e as vozes do Corredor da Dança. Em janeiro começa o Desarquivando, o quadro mensal do programa. Link na bio.</p>
+</blockquote>
+<p><strong>Marcações:</strong> perfis do Núcleo, da Rádio CCSP e de quem participa <strong>[a Comunicação define]</strong>.</p>
+<h2>Post 3 · depois (22/12)</h2>
+<p><strong>Ideia:</strong> um gancho do episódio que faz pensar.</p>
+<p><strong>Corte:</strong> o trecho em que o episódio mostra a única ficha de show do catálogo sem o nome de ninguém: 26 de abril de 1999, "grupo de rap". Sobre o áudio, a imagem da ficha (com autorização do Núcleo). <strong>[confirmar com o Núcleo que o catálogo atual ainda está assim; a contagem foi feita numa cópia de 13/11]</strong></p>
+<p><strong>Texto na tela:</strong> "No campo do artista, só: grupo de rap."</p>
+<p><strong>Legenda (rascunho):</strong></p>
+<blockquote>
+<p>Das fichas de áudio do Núcleo Memória, só uma ficha de show não diz o nome de ninguém. 26 de abril de 1999. No campo do artista: "grupo de rap". O arquivo encontra o que tem nome. Quem eram essas pessoas? Ouça o episódio zero do Rádio Arquivo. Link na bio.</p>
+</blockquote>
+<h2>Material que já existe</h2>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Situação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vídeo da visita guiada (26/11)</td>
+<td>existe; falta editar os cortes</td>
+</tr>
+<tr>
+<td>Fotos da gravação com o Victor</td>
+<td>a localizar</td>
+</tr>
+<tr>
+<td>Fotos do dia da gravação no estúdio</td>
+<td>não há</td>
+</tr>
+<tr>
+<td>Capa do Rádio Arquivo</td>
+<td>depende da equipe de design (G1)</td>
+</tr>
+<tr>
+<td>Imagens do acervo (fichas, cartazes)</td>
+<td>dependem de autorização do Núcleo</td>
+</tr>
+</tbody>
+</table>
+<h2>Padrão para os próximos episódios</h2>
+<ul>
+<li><strong>Post 1, uma semana antes:</strong> um item do acervo que abre o episódio (foto, cartaz, recorte) e a pergunta do episódio.</li>
+<li><strong>Post 2, no dia:</strong> carrossel com a arte do episódio e as imagens do acervo.</li>
+<li><strong>Post 3, alguns dias depois:</strong> corte de 30 a 45 s com a melhor fala do episódio.</li>
+<li><strong>Programa novo:</strong> pelo menos 4 posts a mais (apresentação do programa e os 3 do primeiro episódio).</li>
+</ul></article></main><footer><img src="../assets/id-visual/ccsp-regua-de-logos.png" alt="Associação Amigos do CCSP, Centro Cultural São Paulo e Prefeitura de São Paulo">Rádio Arquivo · Núcleo Memória do Centro Cultural São Paulo. Página mantida pela Voz Ativa Produções. Identidade visual provisória, tirada do site do Núcleo (ver D3). Achou um erro? Avise no grupo com o código do item.</footer></body></html>
