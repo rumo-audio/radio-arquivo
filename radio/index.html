@@ -1,0 +1,162 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Rádio CCSP · Rádio Arquivo</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet"><link rel="icon" href="../assets/id-visual/ccsp-simbolo.png"><style>
+:root{--bordo:#692631;--bordo2:#4d1b24;--preto:#000;--ink:#1d1d1d;--graf:#414141;--muted:#6b6b6b;--line:#e2dcdc;--bg:#f7f5f3;--card:#fff;--amarelo:#FFD800;--verm:#EE4034;
+--sans:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--cond:"Roboto Condensed","Roboto",Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+a{color:var(--bordo)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+.top{background:var(--bordo);color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.top .in{max-width:1080px;margin:0 auto;padding:18px 18px 22px}
+.top .brand{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:18px}.top img.logo{height:34px;width:auto;display:block}.top img.boat{height:38px;width:auto;opacity:.95}
+.kick{font:700 12px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font:900 clamp(28px,6vw,46px)/1.05 var(--sans);margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+.top p.sub{margin:0;max-width:720px;font-weight:300;font-size:17px;text-wrap:pretty}
+.stamp{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font:400 14px var(--cond)}
+.stamp b{font-weight:700}
+.stamp span{background:rgba(255,255,255,.12);padding:4px 9px;border-radius:999px}
+main{max-width:1080px;margin:0 auto;padding:6px 18px 40px}
+nav.jump{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -18px;padding:8px 18px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav.jump::-webkit-scrollbar{display:none}
+nav.jump a{flex:none;font:700 13.5px var(--cond);text-decoration:none;color:var(--ink);padding:9px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+h2{font:900 24px/1.15 var(--sans);margin:34px 0 4px;scroll-margin-top:64px}
+h2+p.lead{margin:0 0 14px;color:var(--graf)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--graf);margin:6px 0 14px}
+.st{display:inline-flex;align-items:center;gap:6px;font:700 12.5px var(--cond);letter-spacing:.02em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.st i{font-style:normal;font-size:13px}
+.st.feito{background:#1d1d1d;color:#fff}.st.andamento{background:var(--amarelo);color:#000}.st.falta{background:#fff;color:var(--bordo);border:1.5px solid var(--bordo)}.st.definir{background:#ececec;color:#444}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.marcos{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.marcos li{background:var(--card);border-left:5px solid var(--bordo);border-radius:8px;padding:10px 12px}
+.marcos b{display:block;font:900 22px var(--sans);color:var(--bordo)}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.prog{border-top:6px solid var(--c)}
+.prog h3{font:900 19px/1.2 var(--sans);margin:2px 0 2px}
+.prog .tipo{font:700 12.5px var(--cond);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.prog p{margin:8px 0 0;font-size:15px}
+.prog .quem{font-size:13.5px;color:var(--graf);margin-top:8px}
+.tree{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 12px;font:15px/1.6 var(--sans)}
+.tree ul{list-style:none;margin:0;padding-left:18px;border-left:2px solid var(--line)}
+.tree>ul{padding-left:0;border:0}
+.tree li{padding:2px 0 2px 10px;position:relative}
+.tree small{color:var(--muted);font-family:var(--cond)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.filters button{font:700 13.5px var(--cond);min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--bordo);color:#fff;border-color:var(--bordo)}
+.area{margin:0 0 16px}
+.area h3{font:900 18px var(--sans);margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.area h3 small{font:400 14px var(--sans);color:var(--muted)}
+.area .papel{margin:2px 0 8px;font-size:14px;color:var(--graf)}
+.tasks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start}
+.task .id{font:700 14px var(--cond);background:var(--ink);color:#fff;border-radius:6px;padding:2px 7px;margin-top:2px}
+.task .tx{font-size:15px}
+.task .meta{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:13.5px;color:var(--graf)}
+.task.feito .tx{color:var(--muted)}
+.eps{display:grid;gap:10px}
+details.ep{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.ep summary{list-style:none;cursor:pointer;padding:13px 15px}
+details.ep summary::-webkit-details-marker{display:none}
+.ep-top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.ep-top .cod{font:700 14px var(--cond);background:var(--bordo);color:#fff;border-radius:6px;padding:2px 7px}
+.ep-top .dt{font:400 14px var(--cond);color:var(--graf)}
+.ep h3{font:900 18px/1.2 var(--sans);margin:6px 0 8px}
+.bar{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.bar span{height:8px;border-radius:2px;background:#e8e4e4}
+.bar span.ok{background:var(--ink)}.bar span.now{background:var(--amarelo);outline:1.5px solid #000}
+.ep .fase{font-size:13.5px;color:var(--graf);margin-top:6px}
+.ep .fase b{color:var(--bordo)}
+.ep .more{font:700 13px var(--cond);color:var(--bordo);margin-top:6px;display:inline-block}
+.ep .more::after{content:" ▾"}details.ep[open] .more::after{content:" ▴"}
+.ep .body{padding:0 15px 14px;border-top:1px dashed var(--line)}
+.ep .body h5{font:700 12.5px var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:12px 0 4px}
+.ep .body ul{list-style:none;margin:0;padding:0}
+.ep .body .it{display:flex;gap:8px;align-items:baseline;padding:5px 0;border-top:1px dashed var(--line);font-size:14.5px}
+.ep .body .num{font:700 13px var(--cond);min-width:30px}
+.ep .body .txt{flex:1}
+.ep .body .badge{font:700 10.5px var(--cond);text-transform:uppercase;background:var(--bordo);color:#fff;border-radius:4px;padding:2px 5px}
+.ep .body h4{display:none}
+.fases{font-size:13px;color:var(--muted);margin:0 0 10px}
+.docs{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.doc{display:flex;flex-direction:column;gap:6px}
+.doc .h{display:flex;gap:8px;align-items:baseline}
+.doc .id{font:700 14px var(--cond);background:var(--bordo);color:#fff;border-radius:6px;padding:2px 7px}
+.doc h3{font:700 17px/1.25 var(--sans);margin:0}
+.doc p{margin:0;font-size:14.5px;color:var(--graf)}
+.doc .v{font:400 13px var(--cond);color:var(--muted)}
+.doc .acts{display:flex;gap:8px;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;font:700 14.5px var(--cond);text-decoration:none;border:1.5px solid var(--bordo)}
+.btn.p{background:var(--bordo);color:#fff}.btn.s{background:#fff;color:var(--bordo)}
+ol.dec{margin:0;padding-left:22px}ol.dec li{margin:0 0 6px}
+.abertas{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.abertas li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--verm);border-radius:8px;padding:10px 12px}
+.abertas small{display:block;color:var(--muted);font-family:var(--cond);margin-top:3px}
+.how{background:var(--ink);color:#fff;border-radius:12px;padding:16px 18px}
+.how h2{color:#fff;margin-top:0}.how a{color:var(--amarelo)}
+.how ol{margin:6px 0 0;padding-left:20px}.how li{margin-bottom:6px}
+.log{list-style:none;margin:0;padding:0}.log li{padding:8px 0;border-top:1px dashed var(--line)}.log b{font-family:var(--cond)}
+footer{max-width:1080px;margin:0 auto;padding:20px 18px 40px;font-size:13.5px;color:var(--muted)}
+footer img{height:40px;display:block;margin-bottom:10px;background:var(--bordo);padding:6px 8px;border-radius:4px;box-sizing:content-box}
+/* documento */
+.doc-page main{max-width:820px}
+.doc-page .back{display:inline-block;margin:14px 0 0;font:700 14px var(--cond);text-decoration:none}
+.prose{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 20px;margin-top:12px}
+.prose h1{font-size:clamp(24px,5vw,34px);color:var(--bordo);margin:18px 0 6px}
+.prose>p:first-child{margin-top:16px;color:var(--graf)}
+.prose h2{font-size:21px;border-top:3px solid var(--bordo);padding-top:12px;margin-top:28px}
+.prose h3{font:900 17px var(--sans);margin:20px 0 6px}
+.prose p,.prose li{font-size:16px}
+.prose blockquote{margin:8px 0;padding:8px 14px;border-left:4px solid var(--amarelo);background:#fffbe0}
+.prose blockquote p{margin:4px 0}
+.prose table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0;display:block;overflow-x:auto}
+.prose th,.prose td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+.prose th{background:#f2eded;font-family:var(--cond)}
+.prose pre{background:#1d1d1d;color:#fff;padding:12px 14px;border-radius:8px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+.prose code{font-family:ui-monospace,Menlo,monospace}
+.prose ul li input{margin-right:6px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:10px 0}
+.swatches .sw{border-radius:8px;padding:12px 10px;font:13px/1.35 var(--cond);min-height:96px;display:flex;flex-direction:column;gap:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.swatches .sw b{font-size:15px}.swatches .sw small{opacity:.85}
+.swatch-row{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.logo-box{border-radius:8px;padding:16px 18px;display:flex;align-items:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.logo-box.bordo{background:var(--bordo)}.logo-box.preto{background:#000}
+.logo-box img{max-width:100%;height:auto;max-height:46px}
+@media (max-width:600px){.prose{padding:4px 14px 16px;border-radius:0;margin:12px -18px 0;border-left:0;border-right:0}}
+@media print{nav.jump,.filters,.backs,.acts{display:none}body{background:#fff}.prose{border:0;padding:0}details.ep{break-inside:avoid}}
+
+.ola{font:900 clamp(26px,6vw,38px)/1.1 var(--sans);margin:0 0 8px}
+.mini{font:400 14px var(--cond);margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.mini a{color:#fff;background:rgba(255,255,255,.14);padding:6px 10px;border-radius:999px;text-decoration:none}
+.todo{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.todo li{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--bordo);border-radius:10px;padding:12px 14px}
+.todo li.late{border-left-color:var(--verm)}
+.todo .when{font:900 20px var(--sans);color:var(--bordo);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.todo .when small{font:700 12px var(--cond);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.todo .what{font-size:16.5px;margin:4px 0 6px}
+.todo .foot{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px}
+.todo .code{font:700 13px var(--cond);background:var(--ink);color:#fff;border-radius:5px;padding:1px 6px}
+details.rest{margin-top:10px}details.rest summary{cursor:pointer;font:700 14.5px var(--cond);color:var(--bordo);min-height:40px;display:flex;align-items:center}
+.pk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:12px}
+.pk-h{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.pk-h b{font:900 22px var(--sans)}
+.steps{margin:10px 0 0;padding-left:22px}.steps li{margin:0 0 6px;font-size:15.5px}
+.field{border-top:1px dashed var(--line);padding:12px 0 4px}
+.field h4{font:700 13px var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.field .txt{white-space:pre-wrap;font-size:15.5px;background:#faf8f7;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:0}
+.copy{font:700 14px var(--cond);min-height:40px;min-width:92px;padding:0 14px;border-radius:8px;border:1.5px solid var(--bordo);background:var(--bordo);color:#fff;cursor:pointer;flex:none}
+.copy.ok{background:#1d1d1d;border-color:#1d1d1d}
+.warn{display:block;margin-top:6px;font-size:13.5px;color:var(--verm);font-weight:700}
+.files{list-style:none;margin:0;padding:0}.files li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:8px 0;border-top:1px dashed var(--line);font-size:15px}
+.post{border-top:2px solid var(--line);padding-top:10px;margin-top:12px}
+.post .ph{font:900 17px var(--sans);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.post .ph small{font:400 14px var(--cond);color:var(--graf)}
+.agenda{list-style:none;margin:0;padding:0;display:grid;gap:8px}.agenda li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.agenda b{display:block;font:900 17px var(--sans)}
+</style></head>
+<body>
+<header class="top"><div class="in"><div class="brand"><img class="logo" src="../assets/id-visual/nucleo-memoria-logo-branco.png" alt="Núcleo Memória · Centro Cultural São Paulo"><img class="boat" src="../assets/id-visual/nucleo-memoria-barquinho.svg" alt=""></div><p class="kick">Rádio Arquivo · Rádio CCSP</p><h1 class="ola">Olá, Marta</h1><p class="sub">Aqui fica só o que é da Rádio CCSP: estúdio, agenda e programas.</p><div class="stamp"><span>Atualizado em <b>04/12/2026</b></span><span>Próxima atualização: <b>segunda, 07/12/2026</b></span></div><div class="mini"> <a href="../index.html">Central completa</a></div></div></header>
+<main>
+<h2>O que falta</h2><p class="lead">2 itens, em ordem de prazo. Quando terminar, responda no grupo com o código: "R1 feito".</p>
+<ul class="todo"><li class=""><div class="when">contínuo <small></small></div><p class="what">Manter a agenda do Lab Rádio à vista. Hoje: quarta das 10h às 14h livre (o Lab Rádio começa às 14h); terça ao meio-dia tem o Alta Fidelidade</p><div class="foot"><span class="code">R1</span><span class="st andamento"><i aria-hidden="true">◐</i>em andamento</span></div></li><li class=""><div class="when">a combinar <small></small></div><p class="what">Organizar os programas individuais e responder se o Moisés da Rocha entra só com o mensal ou com todos</p><div class="foot"><span class="code">R2</span><span class="st definir"><i aria-hidden="true">◇</i>a definir</span><span><a href="../docs/publicacao-e-brief-visual.html">D3 · Estrutura de publicação e brief para a equipe de design</a></span></div></li></ul>
+<h2>Agenda do estúdio</h2><p class="lead">O que sabemos hoje. Se mudar, avise no grupo.</p><ul class="agenda"><li><b>quarta, das 10h às 14h</b>livre (o Lab Rádio começa às 14h)</li><li><b>terça, ao meio-dia</b>ocupado: Alta Fidelidade, com o Nelson</li></ul>
+<h2>Programas</h2><div class="grid"><article class="card prog" style="--c:#1E1B16"><div class="tipo">perfil-mãe</div><h3>Rádio CCSP</h3><span class="st andamento"><i aria-hidden="true">◐</i>em andamento</span><p>Recuperar o acesso à conta e decidir se o nome do feed muda.</p></article><article class="card prog" style="--c:#414141"><div class="tipo">podcast próprio, dentro do Rádio CCSP</div><h3>Cena Cultural São Paulo</h3><span class="st andamento"><i aria-hidden="true">◐</i>em andamento</span><p>Nova data em negociação; a gravação pode ser remota. Formato livre, sem a vinheta do Rádio Arquivo.</p></article><article class="card prog" style="--c:#7A7A7A"><div class="tipo">Moisés da Rocha, Alex Antunes, Clemente, Ricardo Coelho</div><h3>Programas individuais</h3><span class="st definir"><i aria-hidden="true">◇</i>a definir</span><p>Clemente: episódio gravado e editado, vai ao ar em 11/12. Edgar entra depois.</p></article></div>
+</main><footer><img src="../assets/id-visual/ccsp-cidade-sp-regua-branca.png" alt="Centro Cultural São Paulo e Cidade de São Paulo, Cultura e Economia Criativa">Rádio Arquivo · Núcleo Memória do Centro Cultural São Paulo. Página mantida pela Voz Ativa Produções. Identidade visual provisória, tirada do site do Núcleo (ver D3). Achou um erro? Avise no grupo com o código do item.</footer></body></html>
