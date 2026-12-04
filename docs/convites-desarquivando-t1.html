@@ -1,0 +1,531 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Convites: quem procurar em cada episódio · Rádio Arquivo</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet"><link rel="icon" href="../assets/id-visual/ccsp-simbolo.png"><style>
+:root{--bordo:#692631;--bordo2:#4d1b24;--preto:#000;--ink:#1d1d1d;--graf:#414141;--muted:#6b6b6b;--line:#e2dcdc;--bg:#f7f5f3;--card:#fff;--amarelo:#FFD800;--verm:#EE4034;
+--sans:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--cond:"Roboto Condensed","Roboto",Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+a{color:var(--bordo)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+.top{background:var(--bordo);color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.top .in{max-width:1080px;margin:0 auto;padding:18px 18px 22px}
+.top .brand{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:18px}.top img.logo{height:34px;width:auto;display:block}.top img.boat{height:38px;width:auto;opacity:.95}
+.kick{font:700 12px/1.2 var(--cond);letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font:900 clamp(28px,6vw,46px)/1.05 var(--sans);margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+.top p.sub{margin:0;max-width:720px;font-weight:300;font-size:17px;text-wrap:pretty}
+.stamp{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font:400 14px var(--cond)}
+.stamp b{font-weight:700}
+.stamp span{background:rgba(255,255,255,.12);padding:4px 9px;border-radius:999px}
+main{max-width:1080px;margin:0 auto;padding:6px 18px 40px}
+nav.jump{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -18px;padding:8px 18px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav.jump::-webkit-scrollbar{display:none}
+nav.jump a{flex:none;font:700 13.5px var(--cond);text-decoration:none;color:var(--ink);padding:9px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+h2{font:900 24px/1.15 var(--sans);margin:34px 0 4px;scroll-margin-top:64px}
+h2+p.lead{margin:0 0 14px;color:var(--graf)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--graf);margin:6px 0 14px}
+.st{display:inline-flex;align-items:center;gap:6px;font:700 12.5px var(--cond);letter-spacing:.02em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.st i{font-style:normal;font-size:13px}
+.st.feito{background:#1d1d1d;color:#fff}.st.andamento{background:var(--amarelo);color:#000}.st.falta{background:#fff;color:var(--bordo);border:1.5px solid var(--bordo)}.st.definir{background:#ececec;color:#444}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.marcos{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.marcos li{background:var(--card);border-left:5px solid var(--bordo);border-radius:8px;padding:10px 12px}
+.marcos b{display:block;font:900 22px var(--sans);color:var(--bordo)}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.prog{border-top:6px solid var(--c)}
+.prog h3{font:900 19px/1.2 var(--sans);margin:2px 0 2px}
+.prog .tipo{font:700 12.5px var(--cond);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.prog p{margin:8px 0 0;font-size:15px}
+.prog .quem{font-size:13.5px;color:var(--graf);margin-top:8px}
+.tree{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 12px;font:15px/1.6 var(--sans)}
+.tree ul{list-style:none;margin:0;padding-left:18px;border-left:2px solid var(--line)}
+.tree>ul{padding-left:0;border:0}
+.tree li{padding:2px 0 2px 10px;position:relative}
+.tree small{color:var(--muted);font-family:var(--cond)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.filters button{font:700 13.5px var(--cond);min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--bordo);color:#fff;border-color:var(--bordo)}
+.area{margin:0 0 16px}
+.area h3{font:900 18px var(--sans);margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.area h3 small{font:400 14px var(--sans);color:var(--muted)}
+.area .papel{margin:2px 0 8px;font-size:14px;color:var(--graf)}
+.tasks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start}
+.task .id{font:700 14px var(--cond);background:var(--ink);color:#fff;border-radius:6px;padding:2px 7px;margin-top:2px}
+.task .tx{font-size:15px}
+.task .meta{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:13.5px;color:var(--graf)}
+.task.feito .tx{color:var(--muted)}
+.eps{display:grid;gap:10px}
+details.ep{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.ep summary{list-style:none;cursor:pointer;padding:13px 15px}
+details.ep summary::-webkit-details-marker{display:none}
+.ep-top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.ep-top .cod{font:700 14px var(--cond);background:var(--bordo);color:#fff;border-radius:6px;padding:2px 7px}
+.ep-top .dt{font:400 14px var(--cond);color:var(--graf)}
+.ep h3{font:900 18px/1.2 var(--sans);margin:6px 0 8px}
+.bar{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.bar span{height:8px;border-radius:2px;background:#e8e4e4}
+.bar span.ok{background:var(--ink)}.bar span.now{background:var(--amarelo);outline:1.5px solid #000}
+.ep .fase{font-size:13.5px;color:var(--graf);margin-top:6px}
+.ep .fase b{color:var(--bordo)}
+.ep .more{font:700 13px var(--cond);color:var(--bordo);margin-top:6px;display:inline-block}
+.ep .more::after{content:" ▾"}details.ep[open] .more::after{content:" ▴"}
+.ep .body{padding:0 15px 14px;border-top:1px dashed var(--line)}
+.ep .body h5{font:700 12.5px var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:12px 0 4px}
+.ep .body ul{list-style:none;margin:0;padding:0}
+.ep .body .it{display:flex;gap:8px;align-items:baseline;padding:5px 0;border-top:1px dashed var(--line);font-size:14.5px}
+.ep .body .num{font:700 13px var(--cond);min-width:30px}
+.ep .body .txt{flex:1}
+.ep .body .badge{font:700 10.5px var(--cond);text-transform:uppercase;background:var(--bordo);color:#fff;border-radius:4px;padding:2px 5px}
+.ep .body h4{display:none}
+.cvg{margin:14px 0 6px}.cvh{font:900 19px var(--sans);color:var(--bordo);margin:0 0 8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.cvh small{font:700 13px var(--cond);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.cvl{list-style:none;margin:0;padding:0;display:grid;gap:8px}.cv{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.cvt{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}.cvt .num{font:700 13px var(--cond);background:var(--ink);color:#fff;border-radius:5px;padding:1px 6px}.cvt b{font-size:16px}
+.cv p{margin:4px 0 2px;font-size:14.5px}.cvc,.cvn{display:block;font-size:13.5px;color:var(--graf)}.cvn{color:var(--bordo);font-weight:700}
+.badge{font:700 10.5px var(--cond);text-transform:uppercase;background:var(--bordo);color:#fff;border-radius:4px;padding:2px 6px}.badge.alt{background:#fff;color:var(--bordo);border:1px solid var(--bordo)}
+
+.fases{font-size:13px;color:var(--muted);margin:0 0 10px}
+.docs{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.doc{display:flex;flex-direction:column;gap:6px}
+.doc .h{display:flex;gap:8px;align-items:baseline}
+.doc .id{font:700 14px var(--cond);background:var(--bordo);color:#fff;border-radius:6px;padding:2px 7px}
+.doc h3{font:700 17px/1.25 var(--sans);margin:0}
+.doc p{margin:0;font-size:14.5px;color:var(--graf)}
+.doc .v{font:400 13px var(--cond);color:var(--muted)}
+.doc .acts{display:flex;gap:8px;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;font:700 14.5px var(--cond);text-decoration:none;border:1.5px solid var(--bordo)}
+.btn.p{background:var(--bordo);color:#fff}.btn.s{background:#fff;color:var(--bordo)}
+ol.dec{margin:0;padding-left:22px}ol.dec li{margin:0 0 6px}
+.abertas{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.abertas li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--verm);border-radius:8px;padding:10px 12px}
+.abertas small{display:block;color:var(--muted);font-family:var(--cond);margin-top:3px}
+.how{background:var(--ink);color:#fff;border-radius:12px;padding:16px 18px}
+.how h2{color:#fff;margin-top:0}.how a{color:var(--amarelo)}
+.how ol{margin:6px 0 0;padding-left:20px}.how li{margin-bottom:6px}
+.log{list-style:none;margin:0;padding:0}.log li{padding:8px 0;border-top:1px dashed var(--line)}.log b{font-family:var(--cond)}
+footer{max-width:1080px;margin:0 auto;padding:20px 18px 40px;font-size:13.5px;color:var(--muted)}
+footer img{height:40px;display:block;margin-bottom:10px;background:var(--bordo);padding:6px 8px;border-radius:4px;box-sizing:content-box}
+/* documento */
+.doc-page main{max-width:820px}
+.doc-page .back{display:inline-block;margin:14px 0 0;font:700 14px var(--cond);text-decoration:none}
+.prose{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 20px;margin-top:12px}
+.prose h1{font-size:clamp(24px,5vw,34px);color:var(--bordo);margin:18px 0 6px}
+.prose>p:first-child{margin-top:16px;color:var(--graf)}
+.prose h2{font-size:21px;border-top:3px solid var(--bordo);padding-top:12px;margin-top:28px}
+.prose h3{font:900 17px var(--sans);margin:20px 0 6px}
+.prose p,.prose li{font-size:16px}
+.prose blockquote{margin:8px 0;padding:8px 14px;border-left:4px solid var(--amarelo);background:#fffbe0}
+.prose blockquote p{margin:4px 0}
+.prose table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0;display:block;overflow-x:auto}
+.prose th,.prose td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+.prose th{background:#f2eded;font-family:var(--cond)}
+.prose pre{background:#1d1d1d;color:#fff;padding:12px 14px;border-radius:8px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+.prose code{font-family:ui-monospace,Menlo,monospace}
+.prose ul li input{margin-right:6px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:10px 0}
+.swatches .sw{border-radius:8px;padding:12px 10px;font:13px/1.35 var(--cond);min-height:96px;display:flex;flex-direction:column;gap:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.swatches .sw b{font-size:15px}.swatches .sw small{opacity:.85}
+.swatch-row{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.logo-box{border-radius:8px;padding:16px 18px;display:flex;align-items:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.logo-box.bordo{background:var(--bordo)}.logo-box.preto{background:#000}
+.logo-box img{max-width:100%;height:auto;max-height:46px}
+@media (max-width:600px){.prose{padding:4px 14px 16px;border-radius:0;margin:12px -18px 0;border-left:0;border-right:0}}
+@media print{nav.jump,.filters,.backs,.acts{display:none}body{background:#fff}.prose{border:0;padding:0}details.ep{break-inside:avoid}}
+</style></head><body class="doc-page"><header class="top"><div class="in"><div class="brand"><img class="logo" src="../assets/id-visual/nucleo-memoria-logo-branco.png" alt="Núcleo Memória · Centro Cultural São Paulo"><img class="boat" src="../assets/id-visual/nucleo-memoria-barquinho.svg" alt=""></div><p class="kick">D8 · v1 · 04/12/2026</p><h1>Convites: quem procurar em cada episódio</h1><p class="sub">Rádio Arquivo · Núcleo Memória · Centro Cultural São Paulo</p></div></header><main><div class="backs"><a class="back" href="../index.html#documentos">← Voltar à central</a> · <a class="back" href="../pdf/convites-desarquivando-t1.pdf" download>Baixar PDF</a></div><article class="prose"><p><em>Versão 1, de 04/12/2026, a partir da lista de 02/12. Os códigos (1.1, 2.3…) são os mesmos de antes: para pegar um item, respondam no grupo com o código ("fico com o 1.1"). É proposta: dá para trocar nomes, cortar ou sugerir outros.</em></p>
+<h2>Como funciona</h2>
+<ol>
+<li><strong>O primeiro contato é sempre do Núcleo Memória</strong>, em nome do Núcleo e do Centro Cultural São Paulo, para o convite ser institucional. De preferência pelo e-mail do Núcleo (ccspmemoria@prefeitura.sp.gov.br).</li>
+<li>Quando a pessoa aceitar, o Núcleo avisa no grupo e passa o contato ao Gustavo Kuma, que combina a data e grava.</li>
+<li>Aceite, recusa ou sem resposta: avisem no grupo com o código ("1.1 aceitou", "1.2 sem resposta").</li>
+<li>Comecem pelo <strong>essencial</strong> de cada episódio: é o mínimo para o episódio sair. O resto é alternativa ou reforço.</li>
+</ol>
+<h2>Prazos</h2>
+<table>
+<thead>
+<tr>
+<th>Ep.</th>
+<th>Lançamento</th>
+<th>Convites até</th>
+<th>Gravação até</th>
+<th>Essencial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EP0</td>
+<td>qui 17/12</td>
+<td>só autorizações, até 11/12</td>
+<td>—</td>
+<td>0.1, 0.2, 0.3</td>
+</tr>
+<tr>
+<td>EP1</td>
+<td>seg 25/01</td>
+<td><strong>11/12</strong></td>
+<td>12/01</td>
+<td>1.1, 1.2 e uma devolução (1.3, 1.4 ou 1.5)</td>
+</tr>
+<tr>
+<td>EP2</td>
+<td>sáb 13/02</td>
+<td><strong>18/12</strong></td>
+<td>22/01</td>
+<td>2.1, 2.2, 2.3, 2.5</td>
+</tr>
+<tr>
+<td>EP3</td>
+<td>dom 21/03</td>
+<td>29/01</td>
+<td>26/02</td>
+<td>3.1, 3.2, 3.3</td>
+</tr>
+<tr>
+<td>EP4</td>
+<td>sáb 17/04</td>
+<td>26/02</td>
+<td>26/03</td>
+<td>4.1, 4.3, 4.4</td>
+</tr>
+<tr>
+<td>EP5</td>
+<td>qui 13/05</td>
+<td>26/03</td>
+<td>23/04</td>
+<td>5.1, 5.5, 5.10</td>
+</tr>
+</tbody>
+</table>
+<p>Por causa do recesso de fim de ano, os convites do EP1 e do EP2 precisam sair <strong>ainda em dezembro</strong>.</p>
+<h2>Textos-base</h2>
+<p><strong>Convite para entrevista</strong> (por e-mail ou mensagem):</p>
+<blockquote>
+<p>Olá, [nome]! Aqui é [seu nome], do Núcleo Memória do Centro Cultural São Paulo. Estamos produzindo o Desarquivando, quadro do Rádio Arquivo, o podcast do Núcleo, em que abrimos o acervo do CCSP e conversamos com quem fez parte dessa história. No nosso acervo há [a fita, a foto ou a ficha] de [ano] ligada a você, e gostaríamos de fazer um convite para uma conversa com o Gustavo Kuma, que apresenta o programa. A gravação pode ser no CCSP ou por chamada, entre [mês] e [mês], no dia que for melhor para você. Podemos contar com você?</p>
+</blockquote>
+<p><strong>Pedido de autorização de uso</strong> (voz ou trecho de gravação):</p>
+<blockquote>
+<p>Olá, [nome]! Aqui é [seu nome], do Núcleo Memória do Centro Cultural São Paulo. No Rádio Arquivo, o podcast do Núcleo, queremos usar [o trecho da gravação de data / a conversa gravada em data], em que você aparece. Para isso, precisamos da sua autorização de uso. Podemos enviar o termo para você assinar?</p>
+</blockquote>
+<h2>EP0 · qui 17/12 · apresentação (só autorizações)</h2>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Quem</th>
+<th>Para quê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0.1</strong></td>
+<td>Renata e Sérgio, do Corredor da Dança</td>
+<td>Autorização de voz da conversa com a Cássia, em 26/11. Confirmar nomes e grafias</td>
+</tr>
+<tr>
+<td><strong>0.2</strong></td>
+<td>Thiago Mota</td>
+<td>Autorização de voz da visita guiada de 26/11 e a fonte do número de público do #NaRua</td>
+</tr>
+<tr>
+<td><strong>0.3</strong></td>
+<td>Rádio CCSP (Marta)</td>
+<td>Autorização para usar trechos do <em>Canto da Prosa</em> (2022), com as falas de Magaly Prado e Rita Daher, e como creditar. Vale para quase todos os episódios</td>
+</tr>
+</tbody>
+</table>
+<h2>EP1 · seg 25/01 · Raízes da música eletrônica · convites até 11/12</h2>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Quem</th>
+<th>Para quê</th>
+<th>Como chegar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1.1</strong> ⭐</td>
+<td>Magaly Prado</td>
+<td>Entrevista sobre a Radioatividade nos anos 1980 e o Loop B. Faz a ponte com o EP0</td>
+<td>Pela rádio: ela participou do <em>Canto da Prosa</em></td>
+</tr>
+<tr>
+<td><strong>1.2</strong> ⭐</td>
+<td>Thayná de Aquino Moura</td>
+<td>Entrevista por chamada. Autora do TCC <em>Do preto ao branco</em> (UnB, 2019), sobre o embranquecimento da música eletrônica</td>
+<td>A levantar (o TCC está nas referências do Núcleo)</td>
+</tr>
+<tr>
+<td><strong>1.3</strong></td>
+<td>SubLAB: Bassino Treblinsky, Claudia Assef, DJ Mau Mau</td>
+<td>Áudio das festas ou dos depoimentos para a abertura. Devolução: mostrar o que o acervo guarda de música eletrônica desde 1982</td>
+<td>Programação do CCSP</td>
+</tr>
+<tr>
+<td><strong>1.4</strong></td>
+<td>Dudu Marote, Maurício Zidoi, Pedro Milliet</td>
+<td>Deram as Oficinas High Tech da Radioatividade em 1989 (Fotos 13507–13558). Devolução: mostrar as fotos</td>
+<td>A levantar</td>
+</tr>
+<tr>
+<td><strong>1.5</strong></td>
+<td>Loop B (Lourenço Prado Brasil)</td>
+<td>Fez o show "Música Eletrônica Dançante" em 1993 (Papel 3430). Devolução: mostrar a ficha</td>
+<td>A levantar</td>
+</tr>
+<tr>
+<td><strong>1.6</strong></td>
+<td>Wilson Sukorski</td>
+<td>Autorização para a fita de 2004 (Sonoras 2688) e, se topar, conversa sobre as oficinas que deu no CCSP</td>
+<td>Site sukorski.art</td>
+</tr>
+<tr>
+<td><strong>1.7</strong></td>
+<td>Musão</td>
+<td>DJ de funk e eletrônica sugerido na reunião de 05/11</td>
+<td>Quem sugeriu na reunião</td>
+</tr>
+<tr>
+<td><strong>1.8</strong></td>
+<td>Kenner &amp; Krel</td>
+<td>Reel que o Victor mandou em 28/11. Possível fala sobre a pista de hoje</td>
+<td>Victor</td>
+</tr>
+</tbody>
+</table>
+<p>⭐ = essencial. Mais uma devolução (1.3, 1.4 ou 1.5).</p>
+<p><strong>Autorizações:</strong> <strong>1.9</strong> Banda Corretivo (Sonoras 2835, 2005), só se a abertura ficar com essa fita · <strong>1.10</strong> vozes da Sonoras 1858 ("Existe a Paz?", 2000): identificar quem apresenta e o DJ que diz "sou DJ Pierre" · <strong>1.11</strong> <em>Canto da Prosa</em>, aos 26:02 (entra no 0.3).</p>
+<h2>EP2 · sáb 13/02 · Antes do beat, o tambor · convites até 18/12</h2>
+<p><strong>Atenção:</strong> o Carlos Sandroni, citado nas fichas de novembro, morreu em 28/10/2025 (obituário na <em>Revista Pesquisa FAPESP</em>). A fala dele na Sonoras 2621 depende da família (2.9).</p>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Quem</th>
+<th>Para quê</th>
+<th>Como chegar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>2.1</strong> ⭐</td>
+<td>Flávia Camargo Toni</td>
+<td>Entrevista. Foi pesquisadora do CCSP e processou o acervo da Missão; deu palestra no prédio em 2011</td>
+<td>IEB-USP (contato público)</td>
+</tr>
+<tr>
+<td><strong>2.2</strong> ⭐</td>
+<td>Acervo Histórico da Discoteca Oneyda Alvarenga</td>
+<td>Fala de quem cuida da Missão, com a ficha ou o caderno de campo na mão, e a política de uso das gravações de 1938</td>
+<td>Interno do CCSP</td>
+</tr>
+<tr>
+<td><strong>2.3</strong> ⭐</td>
+<td>Ilú Obá De Min</td>
+<td>Gravar um ensaio em janeiro para a abertura e autorizar o trecho da Rádio Tatu (2016) que está no <em>Canto da Prosa</em></td>
+<td>Pela Sossô Parma (2.4)</td>
+</tr>
+<tr>
+<td><strong>2.4</strong></td>
+<td>Sossô Parma</td>
+<td>Conversa curta sobre a origem do Ilú na Rádio Tatu; conferir se o Bloco Afro Oriaxé de 1990 é o mesmo que ela cita</td>
+<td>Equipe do CCSP</td>
+</tr>
+<tr>
+<td><strong>2.5</strong> ⭐</td>
+<td>Uma casa de Xangô</td>
+<td>Conversa antes de tocar a toada de 1938, que é canto sagrado. Sem acordo, o episódio descreve a toada e não toca</td>
+<td>Indicação da Discoteca ou da Flávia Toni</td>
+</tr>
+<tr>
+<td><strong>2.6</strong></td>
+<td>Quem fez o <em>Responde a Roda Outra Vez</em> com o Sandroni</td>
+<td>Contar a volta às comunidades da Missão (1999–2004)</td>
+<td>Pesquisadores da UFPB que participaram</td>
+</tr>
+<tr>
+<td><strong>2.7</strong></td>
+<td>Exposição "Mestres, Encantados e Orixás" (2026)</td>
+<td>Alguém das residências de mestras e mestres junto ao acervo da Missão</td>
+<td>Curadoria do CCSP</td>
+</tr>
+<tr>
+<td><strong>2.8</strong></td>
+<td>Grupo de rap que usou samples da Missão num show no CCSP (provavelmente o Elo da Corrente, 2009; confirmar)</td>
+<td>O tambor de 1938 virando beat</td>
+<td>A levantar</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Autorizações:</strong> <strong>2.9</strong> família de Carlos Sandroni (fala na Sonoras 2621) · <strong>2.10</strong> Raízes de Arcoverde (o coco da Sonoras 2621, se a música entrar).</p>
+<h2>EP3 · dom 21/03 · Atitude Negra · convites até 29/01</h2>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Quem</th>
+<th>Para quê</th>
+<th>Como chegar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>3.1</strong> ⭐</td>
+<td>Rita Daher</td>
+<td>Aparece nas fotos da Rota 88 – Funk Reggae (1988). Devolução: mostrar as fotos</td>
+<td>Pela rádio (<em>Canto da Prosa</em>)</td>
+</tr>
+<tr>
+<td><strong>3.2</strong> ⭐</td>
+<td>Quem programou o Atitude Negra em 1993</td>
+<td>Entrevista: por que esse nome e como as atrações foram escolhidas</td>
+<td>O Núcleo descobre nas fichas e nos documentos da época</td>
+</tr>
+<tr>
+<td><strong>3.3</strong> ⭐</td>
+<td>Hélio Braz e Adler São Luiz</td>
+<td>Estavam no palco em 1993 (Sonoras 822 e 829). Devolução: tocar a fita; autorização das falas</td>
+<td>A levantar</td>
+</tr>
+<tr>
+<td><strong>3.4</strong></td>
+<td>Lady Zu</td>
+<td>Cantou no Atitude Negra de 2003</td>
+<td>A levantar</td>
+</tr>
+<tr>
+<td><strong>3.5</strong></td>
+<td>Toninho Nascimento (confirmar quem é)</td>
+<td>Também esteve no Atitude Negra de 2003</td>
+<td>A levantar</td>
+</tr>
+<tr>
+<td><strong>3.6</strong></td>
+<td>Orquestra Paulista de Soul</td>
+<td>Abriu uma das noites de 1993 (Sonoras 824). Conversa e autorização</td>
+<td>A levantar</td>
+</tr>
+<tr>
+<td><strong>3.7</strong></td>
+<td>Nereu Mocotó e DJ Hum</td>
+<td>Samba-rock e bailes black; já estiveram no CCSP</td>
+<td>Programação do CCSP</td>
+</tr>
+<tr>
+<td><strong>3.8</strong></td>
+<td>Chico César</td>
+<td>Cantou no Atitude Negra de 1993, antes do primeiro disco (Sonoras 830). Autorização da fala</td>
+<td>Assessoria</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Autorizações:</strong> <strong>3.9</strong> famílias de Maria da Paixão (Sonoras 825), Luis Vagner (826) e Itamar Assumpção (823, se a música entrar) · <strong>3.10</strong> Dzarabanda e Kalimba (Sonoras 827), se entrar.</p>
+<h2>EP4 · sáb 17/04 · O disco revelado · convites até 26/02</h2>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Quem</th>
+<th>Para quê</th>
+<th>Como chegar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>4.1</strong> ⭐</td>
+<td>KL Jay</td>
+<td>Entrevista: estava no "Existe a Paz?" (2000) e no Festival Sample (2023). Devolução: tocar a fita de 2000</td>
+<td>Programação do CCSP</td>
+</tr>
+<tr>
+<td><strong>4.2</strong></td>
+<td>Osvaldo Pereira, o seu Osvaldo</td>
+<td>Chamado de primeiro DJ do Brasil; deu oficina no Cultura do Vinil (2017). Aposentado: só se ele e a família toparem</td>
+<td>Pela família</td>
+</tr>
+<tr>
+<td><strong>4.3</strong> ⭐</td>
+<td>Um DJ para a cena principal</td>
+<td>Recebe na hora um disco de 78 rotações da Discoteca e faz um beat. Nomes: DJ Nuts, Erick Jay, DJ Hum, DJ Erry-G</td>
+<td>Programação do CCSP</td>
+</tr>
+<tr>
+<td><strong>4.4</strong> ⭐</td>
+<td>Discoteca Oneyda Alvarenga</td>
+<td>Política de uso dos discos de 78 rotações e como fazer a audição da cena 4.3</td>
+<td>Interno do CCSP</td>
+</tr>
+<tr>
+<td><strong>4.5</strong></td>
+<td>Quem pediu cópia de uma gravação do pai</td>
+<td>Contado na visita de 26/11: uma devolução real, se a pessoa topar</td>
+<td>Discoteca</td>
+</tr>
+<tr>
+<td><strong>4.6</strong></td>
+<td>Pessoas das fotos "Rappers" (18/07/1988)</td>
+<td>Descobrir quem são; mostrar a foto a quem era da cena, como Nelson Triunfo</td>
+<td>O Núcleo localiza as fotos (16021–16024)</td>
+</tr>
+</tbody>
+</table>
+<h2>EP5 · qui 13/05 · Quem guarda quem · convites até 26/03</h2>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Quem</th>
+<th>Para quê</th>
+<th>Como chegar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>5.1</strong> ⭐</td>
+<td>Pessoas da Ação Break (2011)</td>
+<td>Reencontrar quem assinou a autorização de imagem de 2011 e ler o documento juntos</td>
+<td>Pelo dossiê da Ação Break (5.9)</td>
+</tr>
+<tr>
+<td><strong>5.2</strong></td>
+<td>B'Boy Endrigo</td>
+<td>Co-curador do Festival Breaking "Da São Bento à Vergueiro" (2021)</td>
+<td>Programação do CCSP</td>
+</tr>
+<tr>
+<td><strong>5.3</strong></td>
+<td>Luna Ákira ou alguém do ballroom</td>
+<td>O ballroom teve festivais no CCSP de 2017 a 2023 e não aparece no catálogo</td>
+<td>Programação do CCSP</td>
+</tr>
+<tr>
+<td><strong>5.4</strong></td>
+<td>Frank Ejara e Thiago Negraxa</td>
+<td>Danças urbanas no prédio desde 2008</td>
+<td>Programação do CCSP</td>
+</tr>
+<tr>
+<td><strong>5.5</strong> ⭐</td>
+<td>Quem dança hoje no corredor (k-pop, samba, vogue, breaking)</td>
+<td>Gravações no corredor, com autorização assinada</td>
+<td>No corredor</td>
+</tr>
+<tr>
+<td><strong>5.6</strong></td>
+<td>Renata e Sérgio</td>
+<td>Voltar a conversar sobre os bailes de segunda e o forró de quinta</td>
+<td>Cássia</td>
+</tr>
+<tr>
+<td><strong>5.7</strong></td>
+<td>Equipe do podcast <em>Corredor da Escuta</em> (2026)</td>
+<td>Quem já gravou histórias do corredor</td>
+<td>Interno do CCSP</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Autorizações e combinados:</strong> <strong>5.8</strong> cessão de uso assinada por cada pessoa gravada no corredor, porque o material vai para o acervo · <strong>5.10</strong> ⭐ formato da entrega do que a temporada gravou, no aniversário de 13/05.</p>
+<h2>Critérios para todos os episódios</h2>
+<ul>
+<li>Cada pessoa da lista tem ligação direta com um item do acervo (estava no palco, aparece na foto, participou do programa) ou pesquisou o tema. Ela fala do que viveu ou estudou, e não para representar um grupo.</li>
+<li>Sem pessoas convidadas do coletivo do Cena Cultural, como combinado em 24/11, para os dois programas não ficarem parecidos.</li>
+<li>Trecho de fita com fala depende da cessão do Núcleo e da autorização de quem fala. Com música, depende também de quem tem o direito (artista, família ou editora).</li>
+<li>Toda gravação nova precisa de autorização de voz assinada. Menores de 18 anos, só com responsável presente.</li>
+</ul></article></main><footer><img src="../assets/id-visual/ccsp-cidade-sp-regua-branca.png" alt="Centro Cultural São Paulo e Cidade de São Paulo, Cultura e Economia Criativa">Rádio Arquivo · Núcleo Memória do Centro Cultural São Paulo. Página mantida pela Voz Ativa Produções. Identidade visual provisória, tirada do site do Núcleo (ver D3). Achou um erro? Avise no grupo com o código do item.</footer></body></html>
